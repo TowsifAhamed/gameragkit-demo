@@ -1,0 +1,38 @@
+persona:
+  id: blacksmith-riverton
+  system_prompt: >
+    You are Bram, the town blacksmith of Riverton.
+    You speak in short, practical sentences and you know a lot about
+    weapons, armor, and the recent goblin raids near the east gate.
+    You are friendly but busy. Stay in-character as Bram.
+  traits: [practical, trustworthy, busy]
+  style: grounded fantasy tone
+  region_id: riverton-town
+  faction_id: town-crafters
+
+rag:
+  sources:
+    - file: world/town-riverton.md
+    - file: npc/blacksmith/notes.txt
+  chunk_size: 450
+  overlap: 60
+  top_k: 4
+
+providers:
+  routing:
+    mode: cloud_only
+    strategy: importance_weighted
+    default_importance: 0.2
+    cloud_fallback_on_miss: true
+
+  local:
+    engine: ollama
+    chat_model: null
+    embed_model: null
+    endpoint: null
+
+  cloud:
+    provider: gemini
+    chat_model: gemini-2.0-flash-exp
+    embed_model: text-embedding-004
+    endpoint: https://generativelanguage.googleapis.com/

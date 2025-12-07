@@ -1,0 +1,23 @@
+persona:
+  id: test-npc
+  system_prompt: Test persona
+  traits: [test]
+  style: test
+  region_id: test-region
+  faction_id: test-faction
+
+rag:
+  sources:
+    - file: world/town-riverton.md
+  chunk_size: 450
+  overlap: 60
+  top_k: 4
+
+providers:
+  routing:
+    mode: cloud_only
+  cloud:
+    provider: gemini
+    chat_model: gemini-1.5-flash
+    embed_model: embedding-001
+    endpoint: https://generativelanguage.googleapis.com/

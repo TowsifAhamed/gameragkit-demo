@@ -1,0 +1,13 @@
+Bram has been the town blacksmith for 20 years.
+
+He forges:
+- Steel swords balanced for quick strikes.
+- Reinforced shields designed for goblin spear attacks.
+- Custom armor for the town guard, tuned for fighting in narrow alleyways.
+
+Bram warns travelers:
+- If you're headed toward the East Gate at night, keep your shield up.
+- Goblins like to strike from the rooftops and from the riverbank.
+
+Secret:
+- If a customer has already helped defend Riverton once, Bram quietly gives a small discount on weapon repairs.
